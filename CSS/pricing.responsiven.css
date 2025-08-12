@@ -1,0 +1,197 @@
+@media (max-width: 1024px) {
+  .pricing-cards-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .plan-card {
+    width: 80%;
+  }
+
+  .off-all-section .content-box {
+    flex-direction: column;
+    padding: 30px;
+  }
+
+  .off-all-section .text-container {
+    align-items: center;
+    text-align: center;
+  }
+
+  .off-all-section .image-container {
+    margin-top: 20px;
+  }
+
+  .testimonials-section .content-wrapper {
+    flex-direction: column;
+    padding: 0;
+  }
+
+  .testimonials-section .testimonial-carousel {
+    flex-direction: column;
+  }
+
+  .testimonials-section .testimonial-card {
+    height: auto;
+  }
+
+  .testimonials-section .testimonial-image {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* For screens smaller than 768px (e.g., larger phones) */
+@media (max-width: 768px) {
+  .flexible-plans-section,
+  .compare-section,
+  .off-all-section,
+  .testimonials-section {
+    padding: 40px 15px;
+  }
+
+  .plans-heading,
+  .compare-section .main-heading,
+  .off-all-section .main-heading {
+    font-size: 32px;
+  }
+
+  .plans-sub-text,
+  .off-all-section .description {
+    font-size: 16px;
+  }
+
+  .pricing-cards-container,
+  .pricing-toggle {
+    gap: 15px;
+  }
+
+  .pricing-toggle {
+    padding: 5px;
+  }
+
+  .plan-card {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .off-all-section .content-box {
+    padding: 20px;
+  }
+
+  .image-container img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .off-all-section .join-btn button {
+    padding: 15px 40px;
+    font-size: 14px;
+  }
+
+  .compare-section .pricing-table {
+    margin-bottom: 30px;
+  }
+
+  .compare-section .pricing-table table {
+    min-width: 600px;
+  }
+
+  .feature-column-header{
+    display: none;
+  }
+
+  .pricing-plan-row{
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    justify-content: space-between;
+    /* border: 2px solid red; */
+  }
+
+  .points{
+    /* border: 2px solid red; */
+    width: 100%;
+  }
+
+  .feature-title{
+    font-weight: bold;
+    margin-bottom: 15px;
+  }
+
+  .testimonials-image-container img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .testimonials-section .main-heading {
+    font-size: 2rem;
+  }
+
+  .testimonials-section .nav-button {
+    display: none; /* Hide navigation buttons on mobile */
+  }
+
+  .testimonials-section .content-wrapper {
+    gap: 15px;
+  }
+
+  .testimonials-section .author-info {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .testimonials-section .author-info .author-details {
+    align-items: center;
+  }
+
+  .testimonials-section .premium-plan {
+    margin-left: 0;
+    margin-top: 10px;
+  }
+}
+
+/* For screens smaller than 480px (e.g., small phones) */
+@media (max-width: 480px) {
+  .plans-heading,
+  .compare-section .main-heading,
+  .off-all-section .main-heading {
+    font-size: 24px;
+  }
+
+  .plans-sub-text,
+  .off-all-section .description {
+    font-size: 14px;
+  }
+
+  .off-all-section .content-box {
+    border-radius: 5px;
+  }
+
+  .off-all-section .join-btn button {
+    padding: 12px 30px;
+    font-size: 12px;
+  }
+
+  .compare-section .pricing-table table {
+    min-width: 400px;
+  }
+
+  .testimonials-section .main-heading {
+    font-size: 1.5rem;
+  }
+
+  .testimonials-section .quote-icon {
+    font-size: 3rem;
+  }
+
+  .testimonials-section .testimonial-card {
+    padding: 20px;
+  }
+
+  .testimonials-section .quote-text {
+    font-size: 1rem;
+  }
+}
+

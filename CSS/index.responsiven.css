@@ -1,0 +1,354 @@
+/* ----------------------------------------------------- 1024 --------------------------------------------------- */
+
+@media (max-width: 1024px) {
+  .main-header {
+    padding: 15px 30px;
+    width: 95%;
+  }
+
+  nav > ul {
+    gap: 5px;
+  }
+
+  nav > ul > li > a {
+    padding: 8px;
+    font-size: 14px;
+  }
+
+  .hero-text h1 {
+    font-size: 50px;
+  }
+
+  .hero-text p {
+    font-size: 20px;
+    max-width: 700px;
+  }
+
+  .discover-section {
+    height: auto; /* Allow height to adjust automatically */
+    flex-direction: column; /* Stack all sections vertically */
+    padding: 30px 20px;
+    gap: 30px;
+  }
+
+  .discover-section .discover-left,
+  .discover-section .discover-center,
+  .discover-section .discover-right {
+    margin: 0; /* Reset margins for better centering */
+    width: 100%;
+    text-align: center;
+  }
+
+  .discover-left h1 {
+    font-size: 28px;
+  }
+
+  .discover-section .discover-center {
+    width: 250px;
+    height: 300px;
+  }
+
+  .discover-section > .discover-right {
+    height: auto;
+  }
+
+  .discover-section > .discover-right > p {
+    font-size: 18px;
+  }
+
+  .discover-section > .discover-right > button {
+    margin: 20px auto 0; /* Center the button */
+  }
+}
+
+/* ------------------------------------------------------ 768 -------------------------------------------------------- */
+
+@media (max-width: 768px) {
+  .header-btn {
+    display: flex;
+  }
+
+  .header-btn-first {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 30px;
+    /* border: 2px solid red; */
+  }
+
+  nav ul {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #333333;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    padding: 10px 0;
+    z-index: 1000;
+    font-size: 100px;
+  }
+  nav ul li {
+    width: 100%;
+    text-align: center;
+    font-weight: bold;
+    margin: 5px 0;
+  }
+  nav ul li a {
+    display: block;
+    padding: 10px;
+    color: white;
+    background-color: #333333;
+    border-radius: 100px;
+  }
+  nav ul li a.active-a {
+    background-color: #bafd00;
+    color: #064343;
+  }
+
+  nav ul li a {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+
+  .hero-text h1 {
+    font-size: 48px;
+  }
+
+  .hero-text p {
+    font-size: 18px;
+  }
+
+  .discover-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .discover-section .discover-left,
+  .discover-section .discover-right {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .discover-section .discover-right button {
+    margin: 20px auto;
+  }
+
+  .what-we-offer .what-we-offer-second {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .what-we-offer .what-we-offer-second .what-we-offer-second-left,
+  .what-we-offer .what-we-offer-second .what-we-offer-second-center {
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  .what-we-offer-second-left {
+    display: flex;
+    /* border: 2px solid red; */
+  }
+
+  .what-we-offer .what-we-offer-second .what-we-offer-second-center p {
+    margin-top: 10px;
+  }
+
+  .what-we-offer-third {
+    margin-top: 0;
+  }
+
+  .what-we-offer-second-left-third h1 {
+    margin-bottom: 20px;
+  }
+
+  .what-we-offer-second-third{
+    flex-direction: column;
+  }
+
+  .what-we-offer-second-third .what-we-offer-second-third-img1 {
+    margin-left: 0;
+    margin-bottom: 10px;
+    display: none;
+  }
+  .what-we-offer-second-third-img2{
+    display: block;
+    width: 90%;
+    margin-bottom: 10px;
+  }
+
+  .proven-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .expert-section-content2-main-grid {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .choose-section-content2 {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .choose-section-content2-gird {
+    width: 80%;
+  }
+
+  .choose-section-content2-gird-center {
+    display: none;
+  }
+
+  .choose-section .choose-section-content2 .choose-section-content2-gird {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .choose-section-content2-gird-right {
+    text-align: left;
+    align-items: center;
+    text-align: left;
+    /* background-color: aqua; */
+    gap: 10px;
+    width: 100%;
+  }
+
+  .what-our-section {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .what-our-section-left{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .what-our-section-left h1,
+  .what-our-section-left p {
+    text-align: center;
+  }
+
+  .what-our-section-center img {
+    height: auto;
+    width: 80%;
+    margin-top: 30px;
+  }
+
+  .what-our-section-right-img1 {
+    display: none;
+  }
+
+  .what-our-section-right p {
+    margin-left: 0;
+  }
+
+  .footer-top {
+    display: flex;
+    align-items: center;
+    /* flex-direction: column; */
+  }
+
+  .footer-heading {
+    font-size: 32px;
+  }
+
+  .footer-main {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .footer-time1 {
+    /* flex-direction: column; */
+    gap: 10px;
+  }
+
+  .footer-column ul {
+    /* flex-direction: column; */
+    align-items: start;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+
+  .social-links {
+    margin-top: 15px;
+  }
+}
+
+/* ----------------------------------------------------------- 480 --------------------------------------------------- */
+
+@media (max-width: 480px) {
+  .hero-text h1 {
+    font-size: 36px;
+  }
+
+  .hero-text p {
+    font-size: 16px;
+  }
+
+  .main-header {
+    margin-top: 15px;
+    width: 95%;
+  }
+
+  nav ul {
+    gap: 5px;
+    padding: 0;
+  }
+
+  nav ul li a {
+    font-size: 12px;
+    padding: 5px 8px;
+  }
+
+  .hero-img {
+    height: 200px;
+  }
+
+  .discover-left h1 {
+    font-size: 24px;
+  }
+
+  .what-we-offer .what-we-offer-first h1 {
+    font-size: 32px;
+  }
+
+  .what-we-offer .what-we-offer-first p {
+    font-size: 18px;
+  }
+
+  .expert-section .expert-section-content1 h1 {
+    font-size: 32px;
+  }
+
+  .expert-section .expert-section-content1 p {
+    font-size: 16px;
+  }
+
+  .choose-section .choose-section-content1 h1 {
+    font-size: 32px;
+  }
+
+  .choose-section .choose-section-content1 p {
+    font-size: 16px;
+  }
+
+  .what-our-section-left h1 {
+    font-size: 32px;
+  }
+
+  .what-our-section-left p {
+    font-size: 16px;
+  }
+
+  .footer-heading {
+    font-size: 28px;
+  }
+}
+

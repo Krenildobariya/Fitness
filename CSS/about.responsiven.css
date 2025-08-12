@@ -1,0 +1,185 @@
+@media (max-width: 1024px) {
+  .hero-first,
+  .hero-section,
+  .why-section,
+  .driven-section,
+  .faq-container,
+  .footer {
+    padding-left: 50px;
+    padding-right: 50px;
+  }
+
+  .why-section-first-content2-gird {
+    width: 220px;
+  }
+
+  .about-hero-section {
+    flex-direction: column;
+  }
+
+  .about-hero-section img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .about-hero-section-left-second{
+    width: 100%;
+    height: 100%;
+  }
+
+  .about-hero-section-left-second img {
+    width: 100%;
+    height: 100%;
+  }
+  
+  .about-hero-section-left-second-content{
+    width: 100%;
+    height: 100%;
+  }
+}
+
+@media (max-width: 992px) {
+  .hero-first,
+  .hero-section,
+  .why-section-first,
+  .driven-section,
+  .faq-container {
+    /* flex-direction: column; */
+    text-align: center;
+    gap: 30px;
+  }
+
+  .hero-section-left,
+  .hero-section-right,
+  .driven-section-left,
+  .driven-section-right,
+  .why-section-first-content1,
+  .why-section-first-content2,
+  .left-content,
+  .right-content {
+    width: 100%;
+    text-align: center;
+    align-items: center;
+  }
+
+  .hero-section {
+    padding: 30px 20px;
+  }
+
+  .why-section {
+    padding: 80px 20px;
+    padding-left: 20px;
+  }
+
+  .hero-section-left-second {
+    width: 100%;
+    height: 350px;
+  }
+
+  .hero-section-left-second-content {
+    margin: 0 auto;
+    width: 260px;
+  }
+
+  .why-section-second {
+    width: 100%;
+    height: 350px;
+  }
+
+  .driven-section {
+    height: auto;
+    padding: 50px 20px;
+    gap: 30px;
+  }
+
+  .driven-section-right {
+    width: 100%;
+    height: 400px;
+  }
+
+  .faq-container {
+    padding: 50px 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-first h1,
+  .hero-section-left-first h1,
+  .why-section-first-content1 h1,
+  .driven-section-left h1,
+  .main-heading {
+    font-size: 32px;
+  }
+
+  .hero-first p,
+  .hero-section-left-first p,
+  .why-section-first-content1 p,
+  .driven-section-left p,
+  .sub-text {
+    font-size: 18px;
+  }
+
+  .hero-section-left-second {
+    height: 250px;
+  }
+
+  .why-section-first-content2-gird {
+    width: 100%;
+    height: auto;
+  }
+
+  .why-section-second {
+    height: 250px;
+  }
+
+  .driven-section-right {
+    height: 350px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-first h1,
+  .hero-section-left-first h1,
+  .why-section-first-content1 h1,
+  .driven-section-left h1,
+  .main-heading {
+    font-size: 28px;
+  }
+
+  .hero-first,
+  .hero-section,
+  .why-section-first,
+  .driven-section,
+  .faq-container {
+    flex-direction: column;
+  }
+
+  .hero-first p,
+  .hero-section-left-first p,
+  .why-section-first-content1 p,
+  .driven-section-left p,
+  .sub-text {
+    font-size: 16px;
+  }
+
+  .hero-section-left-second {
+    height: 200px;
+  }
+
+  .hero-section-left-second-content {
+    width: 220px;
+    font-size: 16px;
+  }
+
+  .hero-section-left-second-content .play-btn {
+    width: 30px;
+  }
+
+  .why-section-second {
+    height: 200px;
+  }
+
+  .driven-section-right {
+    height: 300px;
+  }
+}

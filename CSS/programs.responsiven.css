@@ -1,0 +1,230 @@
+@media (max-width: 1024px) {
+  .programs-hero-section {
+    padding: 20px;
+  }
+
+  .main-header {
+    width: 90%;
+    padding: 10px 40px;
+  }
+
+  .main-logo {
+    font-size: 20px;
+  }
+
+  .what-you-section,
+  .testimonial-section {
+    padding: 60px;
+  }
+
+  .what-you-section .benefits-grid {
+    width: 100%;
+    gap: 15px;
+  }
+
+  .what-you-section .benefit-item {
+    width: 100%;
+  }
+
+  .what-you-section .icon-container {
+    width: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+  }
+
+  .what-you-section .icon-container img {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (max-width: 992px) {
+  nav ul {
+    display: none; /* Hide navigation links on smaller screens */
+  }
+
+  .main-header {
+    width: 90%;
+    padding: 10px 20px;
+  }
+
+  .hero-first {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+    width: 90%;
+  }
+
+  .what-you-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .what-you-section .left-content {
+    align-items: center;
+  }
+
+  .what-you-section .right-image {
+    width: 100%;
+  }
+
+  .what-you-section .right-image img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .what-you-section .benefits-grid {
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
+
+  .what-you-section .benefit-item {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .what-you-section .benefit-text {
+    text-align: left;
+  }
+
+  .testimonial-section {
+    padding: 50px 20px;
+  }
+
+  .testimonial-body {
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+  }
+
+  .testimonial-left-content,
+  .testimonial-right-content {
+    width: 100%;
+  }
+
+  .testimonial-left-content {
+    /* border: 2px solid red; */
+    width: 100%;
+  }
+
+  .testimonial-image-container {
+    width: 100%;
+    margin-top: 0;
+  }
+
+  .testimonial-image-container img{
+    width: 100%;
+    height: 100%;
+  }
+
+  .testimonial-rating-box {
+    /* position: static; */
+    margin-top: 20px;
+  }
+
+  .testimonial-box {
+    padding: 30px;
+  }
+
+  .reviewer-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-first h1,
+  .what-you-section .main-heading,
+  .testimonial-header-content .main-heading {
+    font-size: 32px;
+  }
+
+  .hero-first p,
+  .what-you-section .sub-text,
+  .testimonial-header-content .sub-text {
+    font-size: 18px;
+  }
+
+  .what-you-section .benefit-item {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .what-you-section .benefit-text {
+    text-align: center;
+  }
+
+  .testimonial-image-container {
+    width: 90%;
+  }
+
+  .testimonial-rating-box {
+    width: 100%;
+    left: 0;
+    transform: none;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .main-logo {
+    font-size: 16px;
+  }
+
+  .main-logo img {
+    width: 25px;
+  }
+
+  .hero-first h1,
+  .what-you-section .main-heading,
+  .testimonial-header-content .main-heading {
+    font-size: 28px;
+  }
+
+  .hero-first p,
+  .what-you-section .sub-text,
+  .testimonial-header-content .sub-text {
+    font-size: 16px;
+  }
+
+  .what-you-section .benefits-grid {
+    gap: 10px;
+  }
+
+  .what-you-section .benefit-item {
+    width: 100%;
+  }
+
+  .what-you-section .icon-container img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .what-you-section .benefit-text h3 {
+    font-size: 18px;
+  }
+
+  .what-you-section .benefit-text p {
+    font-size: 14px;
+  }
+
+  .testimonial-header-content .main-heading {
+    font-size: 28px;
+  }
+
+  .testimonial-box {
+    padding: 20px;
+  }
+
+  .testimonial-box .quote-text {
+    font-size: 16px;
+  }
+
+  .testimonial-box .review-text {
+    font-size: 14px;
+  }
+}

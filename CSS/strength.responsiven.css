@@ -1,0 +1,92 @@
+@media (max-width: 1150px) {
+  .high-section {
+    flex-direction: column;
+    padding: 30px;
+  }
+
+  .left-sidebar {
+    width: 100%;
+  }
+
+  .right-content {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 992px) {
+  .signup-section {
+    padding: 40px 20px;
+  }
+
+  .content-wrapper {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .form-container,
+  .image-container {
+    max-width: 100%;
+  }
+
+  .image-container {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .high-section {
+    padding: 20px;
+  }
+
+  .right-content h2 {
+    font-size: 20px;
+  }
+
+  .right-content ul li {
+    width: 100%;
+  }
+
+  .hero-first{
+    flex-direction: column;
+  }
+
+  .main-heading {
+    font-size: 28px;
+  }
+
+  .form-group{
+    width: 100%;
+    /* border: 2px solid red; */
+  }
+
+  .sub-text {
+    font-size: 1rem;
+    margin-bottom: 30px;
+  }
+
+  .signup-btn {
+    width: 100%;
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 576px) {
+  .services li,
+  .class-info p {
+    font-size: 12px;
+  }
+
+  .main-heading {
+    font-size: 24px;
+  }
+
+  .sub-text {
+    font-size: 0.9rem;
+  }
+
+  .signup-form {
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
+
+}

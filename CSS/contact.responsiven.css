@@ -1,0 +1,66 @@
+@media (max-width: 1024px) {
+  .touch-section .container {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .touch-section .left-content,
+  .touch-section .right-content {
+    max-width: 100%;
+  }
+
+  .touch-section .main-heading {
+    font-size: 36px;
+  }
+
+  .touch-section .sub-text {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .touch-section {
+    padding: 30px 15px;
+  }
+
+  .touch-section .contact-form {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .touch-section .form-group.full-width {
+    width: 100%;
+  }
+
+  .touch-section .tag,
+  .touch-section .send-btn {
+    padding: 12px 25px;
+    font-size: 0.9rem;
+  }
+
+  .touch-section .main-heading {
+    font-size: 28px;
+  }
+
+  .touch-section .sub-text {
+    font-size: 16px;
+  }
+
+  .touch-section .right-content {
+    padding: 30px;
+  }
+
+  .touch-section .right-content h3 {
+    font-size: 30px;
+    margin-bottom: 20px;
+  }
+
+  .touch-section .contact-info li .info-text {
+    font-size: 12px;
+  }
+
+  .touch-section .contact-social-links .social-icon img {
+    width: 30px;
+    height: 30px;
+  }
+}

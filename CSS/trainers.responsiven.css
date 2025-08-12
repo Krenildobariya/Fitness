@@ -1,0 +1,70 @@
+@media (max-width: 992px) {
+  .empower-section {
+    flex-direction: column;
+    padding: 50px 20px;
+    text-align: center;
+  }
+
+  .empower-left-content {
+    max-width: 100%;
+  }
+
+  .empower-left-content,
+  .empower-right-images {
+    width: 100%;
+  }
+
+  .empower-heading {
+    font-size: 32px;
+  }
+
+  .empower-sub-text {
+    font-size: 16px;
+  }
+
+  .empower-button {
+    margin: 0 auto 20px;
+  }
+
+  .empower-left-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .empower-benefits-list {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    align-items: start;
+    width: 60%;
+    /* border: 2px solid red; */
+  }
+}
+
+@media (max-width: 768px) {
+  .empower-right-images {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .empower-right-images .side-images {
+    flex-direction: row;
+  }
+  .empower-right-images .main-image-container {
+    height: 300px;
+  }
+  .empower-benefits-list li {
+    justify-content: center;
+    text-align: left;
+  }
+}
+
+@media (max-width: 576px) {
+  .empower-right-images .side-images {
+    flex-direction: column;
+  }
+  .empower-benefits-list li {
+    justify-content: flex-start;
+  }
+}
